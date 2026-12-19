@@ -88,20 +88,12 @@ a:focus-visible {
     font-size: 15px;
     font-weight: bold;
 }
-.record {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 160px;
-    height: 160px;
-    max-width: 100%;
-    margin: 0 auto;
-    background: #31213f;
-    border: 12px solid #715184;
-    border-radius: 50%;
-}
-.record-emoji {
-    font-size: 68px;
+.album-photo {
+    display: block;
+    width: 100%;
+    height: 330px;
+    object-fit: contain;
+    background: #ede2f6;
 }
 .album-name {
     margin: 20px 0 0;
@@ -153,9 +145,14 @@ a:focus-visible {
     background: #44304f;
     border-color: #c7a4ec;
 }
-.emoji {
-    font-size: 43px;
-    margin-bottom: 16px;
+.mood-photo {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    background: #251c2e;
+    border-radius: 8px;
 }
 .mood-card p:last-child, .artist-card p:last-child {
     margin-bottom: 0;
@@ -181,12 +178,32 @@ a:focus-visible {
 .artist-card:hover {
     box-shadow: 0 5px 0 #d2abbc;
 }
-.artist-emoji {
-    width: 85px;
-    padding: 10px;
-    background: #e5cdea;
-    border-radius: 50%;
-    font-size: 40px;
+.artist-photo {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #e8dce2;
+}
+.group-photo {
+    height: auto;
+    margin-bottom: 20px;
+}
+.artist-portraits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+.artist-portrait {
+    flex: 1 1 100px;
+    min-width: 0;
+    margin: 0;
+}
+.artist-portrait figcaption {
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: bold;
     text-align: center;
 }
 /* Список песен. Номер и описание находятся в одной строке. */
@@ -263,6 +280,26 @@ a:focus-visible {
 .footer a:hover {
     color: #ffcca6;
 }
+.photo-credits {
+    margin-top: 26px;
+    color: #d3c4df;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+.photo-credits summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+.photo-credits summary:focus-visible {
+    outline: 3px solid #ffcca6;
+    outline-offset: 5px;
+}
+.photo-credits ul {
+    padding-left: 22px;
+}
+.photo-credits li {
+    margin: 8px 0;
+}
 /* На небольшом экране карточки стоят друг под другом. */
 @media (max-width: 700px) {
     body {
@@ -283,9 +320,15 @@ a:focus-visible {
     .album-cover {
         padding: 22px;
     }
-    .record {
-        width: 170px;
-        height: 170px;
+    .album-photo {
+        height: auto;
+    }
+    .mood-photo {
+        height: auto;
+        max-height: 360px;
+    }
+    .artist-photo {
+        height: auto;
     }
     .row, .gallery {
         flex-direction: column;

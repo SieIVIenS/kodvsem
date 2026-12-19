@@ -146,12 +146,6 @@ nav a:hover {
     background: #16343e;
     text-align: center;
 }
-.hero-emoji {
-    display: block;
-    margin-bottom: 24px;
-    font-size: 5rem;
-    line-height: 1.4;
-}
 .panel-label {
     margin-bottom: 10px;
     color: #ffd09b;
@@ -181,13 +175,8 @@ nav a:hover {
     border-radius: 28px;
 }
 .about-text {
+    flex: 1;
     min-width: 0;
-}
-.section-emoji {
-    display: block;
-    flex-shrink: 0;
-    font-size: 4rem;
-    line-height: 1.3;
 }
 .about-panel p {
     margin-bottom: 0;
@@ -207,12 +196,6 @@ nav a:hover {
     border: 1px solid #4b7f8e;
     border-radius: 28px;
     background: #14313b;
-}
-.card-emoji {
-    display: block;
-    margin-bottom: 18px;
-    font-size: 3.5rem;
-    line-height: 1.4;
 }
 .technology-label {
     margin-bottom: 18px;
@@ -240,9 +223,6 @@ nav a:hover {
 }
 .mission-title .eyebrow {
     color: #326567;
-}
-.mission-title .section-emoji {
-    margin-bottom: 20px;
 }
 .destination {
     margin-bottom: 0;
@@ -291,11 +271,6 @@ nav a:hover {
 .idea-card > div {
     min-width: 0;
 }
-.idea-emoji {
-    flex-shrink: 0;
-    font-size: 2.8rem;
-    line-height: 1.3;
-}
 .idea-card p {
     margin-bottom: 0;
     color: #c6e4e9;
@@ -306,6 +281,84 @@ nav a:hover {
 }
 .back-link {
     font-size: 1rem;
+}
+
+/* Изображения в основных блоках */
+.hero-figure, .section-figure, .mission-figure, .card-figure, .idea-figure {
+    min-width: 0;
+    margin: 0;
+}
+.hero-figure, .mission-figure, .card-figure {
+    margin-bottom: 20px;
+}
+.hero-photo, .section-photo, .mission-photo, .card-photo, .idea-photo {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    background: #eaf5f3;
+}
+.hero-photo, .mission-photo {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+}
+.hero-photo {
+    border-radius: 14px;
+}
+.section-figure {
+    flex: 0 0 220px;
+    width: 220px;
+}
+.section-photo {
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+.card-photo {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+.hero-figure figcaption, .section-figure figcaption, .mission-figure figcaption,
+.card-figure figcaption, .idea-figure figcaption {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+.photo-credits {
+    margin: 30px 0;
+    padding: 22px;
+    border: 1px solid #4b7f8e;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+.photo-credits summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+.photo-credits summary:focus-visible {
+    outline: 3px solid #ffd09b;
+    outline-offset: 5px;
+}
+.photo-credits li {
+    margin-bottom: 10px;
+}
+.photo-credits p:last-child {
+    margin-bottom: 0;
+}
+
+.card-figure .card-photo {
+    margin-bottom: 0;
+}
+.card-figure figcaption {
+    min-height: 2.6em;
+}
+.idea-figure {
+    flex: 0 0 120px;
+    width: 120px;
+}
+.idea-photo {
+    aspect-ratio: 1;
+    object-fit: contain;
 }
 
 /* Подпись автора */
@@ -349,9 +402,6 @@ nav a:hover {
     .header {
         align-items: flex-start;
     }
-    .hero-emoji {
-        font-size: 4rem;
-    }
     .section {
         padding-top: 32px;
         padding-bottom: 20px;
@@ -367,6 +417,20 @@ nav a:hover {
     }
     .technology-card, .idea-card {
         flex-basis: auto;
+    }
+    .section-figure {
+        flex-basis: auto;
+        width: 100%;
+    }
+    .section-photo {
+        aspect-ratio: 4 / 3;
+    }
+    .idea-figure {
+        flex-basis: auto;
+        width: 100%;
+    }
+    .idea-photo {
+        aspect-ratio: 4 / 3;
     }
     .mission-panel {
         padding: 28px;

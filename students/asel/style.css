@@ -72,7 +72,7 @@ a:focus-visible {
     text-transform: uppercase;
 }
 
-/* Обложка книги: название и карточка с эмодзи */
+/* Обложка книги: название и фотография блюда */
 .header {
     display: flex;
     align-items: center;
@@ -174,11 +174,15 @@ a:focus-visible {
     box-shadow: 0 3px 8px #decfb7;
 }
 
-.dish-emoji {
+.dish-image {
     display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
     margin-bottom: 17px;
-    font-size: 48px;
-    line-height: 1.3;
+    border-radius: 3px;
+    background: #f7eedc;
 }
 
 .card-note {
@@ -187,6 +191,10 @@ a:focus-visible {
     border-top: 1px solid #d9c7ae;
     color: #795c42;
     font-size: 16px;
+}
+
+.dish-image-contain {
+    object-fit: contain;
 }
 
 /* Рецепт: слева продукты, справа нумерованные шаги */
@@ -324,6 +332,71 @@ a:focus-visible {
 
 .header-card {
     max-width: 100%;
+}
+
+.photo-cover {
+    padding: 8px;
+}
+
+.photo-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.photo-cover p {
+    padding: 12px 4px 4px;
+}
+
+.image-note {
+    display: block;
+    margin: -7px 0 16px;
+    color: #795c42;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.photo-cover .image-note {
+    margin: 6px 0 4px;
+}
+
+.photo-credits {
+    margin-top: 26px;
+    padding: 18px 20px;
+    border: 1px solid #d2bba2;
+    background: #f7eedc;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.photo-credits summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.photo-credits summary:focus-visible {
+    outline: 3px solid #a64c33;
+    outline-offset: 4px;
+}
+
+.photo-credits[open] summary {
+    margin-bottom: 14px;
+}
+
+.photo-credits ul {
+    padding-left: 20px;
+}
+
+.photo-credits li {
+    margin-bottom: 8px;
+}
+
+.photo-credits p:last-child {
+    margin-bottom: 0;
+}
+
+h1, h2, h3, p, li, a {
+    overflow-wrap: break-word;
 }
 
 .footer {
