@@ -20,7 +20,7 @@ body {
     border-top: 10px solid #087c83;
 }
 
-/* Шапка: большой заголовок и цветная открытка. */
+/* Шапка: большой заголовок и фотография города. */
 .header {
     display: flex;
     align-items: center;
@@ -30,7 +30,7 @@ body {
 }
 
 .header-text {
-    width: 65%;
+    width: 55%;
 }
 
 .label {
@@ -52,22 +52,23 @@ body {
 }
 
 .header-card {
-    width: 28%;
-    padding: 24px 16px;
+    width: 41%;
+    padding: 0 0 12px;
     background: #d9f2f0;
     text-align: center;
     border-bottom: 7px solid #087c83;
 }
 
-.header-emoji {
-    font-size: 94px;
-    margin: 0;
+.header-photo {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .header-card-text {
     font-size: 20px;
     font-weight: bold;
-    margin: 8px 0;
+    margin: 12px 16px 0;
 }
 
 /* Меню похоже на оглавление путеводителя. */
@@ -131,18 +132,20 @@ a:focus-visible {
 
 .about-photo {
     width: 30%;
-    padding: 30px 15px;
+    padding: 0 0 12px;
     background: #fff0db;
     text-align: center;
 }
 
-.big-emoji {
-    font-size: 100px;
-    margin: 0;
+.about-image {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .small-text {
     font-size: 17px;
+    margin: 12px 15px 0;
 }
 
 .about-text {
@@ -163,9 +166,13 @@ a:focus-visible {
     background: #eef8f7;
 }
 
-.fact-emoji {
-    font-size: 32px;
-    margin: 0;
+.fact-image {
+    display: block;
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin: 0 auto;
 }
 
 .fact-text {
@@ -188,9 +195,12 @@ a:focus-visible {
     background: #f2f8f8;
 }
 
-.card-emoji {
-    font-size: 52px;
-    margin: 0 0 12px;
+.place-image {
+    display: block;
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    margin: 0 0 18px;
 }
 
 .card-title {
@@ -269,6 +279,36 @@ a:focus-visible {
     font-size: 16px;
 }
 
+.photo-credits {
+    margin-top: 24px;
+    color: #435b60;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.photo-credits summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.photo-credits summary:focus-visible {
+    outline: 3px solid #d4492b;
+    outline-offset: 5px;
+}
+
+.photo-credits ul {
+    padding-left: 22px;
+}
+
+.photo-credits li {
+    margin: 6px 0;
+}
+
+.photo-credits a {
+    color: #087078;
+    text-underline-offset: 3px;
+}
+
 /* На узком экране блоки становятся друг под другом. */
 @media (max-width: 700px) {
     .page {
@@ -311,6 +351,10 @@ a:focus-visible {
     }
 
     .fact-text {
+        margin: 0;
+    }
+
+    .fact-image {
         margin: 0;
     }
 
@@ -413,6 +457,10 @@ a:focus-visible {
     }
 
     .photo, .gallery-row.two-photos .photo {
+        height: auto;
+    }
+
+    .place-image {
         height: auto;
     }
 }
