@@ -1,0 +1,341 @@
+/* Основа страницы: тёмный сливовый фон и светлый текст. */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 30px 20px;
+    background: #1d1625;
+    color: #f4edf9;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+h1, h2, h3, p {
+    margin-top: 0;
+}
+h1, h2, h3 {
+    line-height: 1.2;
+    overflow-wrap: break-word;
+}
+h1 {
+    font-size: 54px;
+    margin-bottom: 24px;
+}
+h2 {
+    font-size: 34px;
+    margin-bottom: 22px;
+}
+h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+a {
+    color: #e0c7ff;
+}
+a:focus-visible {
+    outline: 3px solid #ffcca6;
+    outline-offset: 5px;
+}
+.label {
+    color: #d0b2eb;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+/* Шапка похожа на обложку музыкального альбома. */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    background: #31213f;
+    border-bottom: 8px solid #c7a4ec;
+}
+.header-text {
+    flex: 3;
+    min-width: 0;
+}
+.subtitle {
+    font-size: 21px;
+}
+.button {
+    display: inline-block;
+    padding: 13px 20px;
+    background: #f6bf9e;
+    color: #352039;
+    border-radius: 24px;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.button:hover {
+    background: #ffe1ca;
+}
+.album-cover {
+    flex: 2;
+    min-width: 0;
+    padding: 24px;
+    background: #d7b9f3;
+    color: #382242;
+    text-align: center;
+}
+.album-label {
+    font-size: 15px;
+    font-weight: bold;
+}
+.record {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    height: 160px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: #31213f;
+    border: 12px solid #715184;
+    border-radius: 50%;
+}
+.record-emoji {
+    font-size: 68px;
+}
+.album-name {
+    margin: 20px 0 0;
+    font-size: 19px;
+    font-weight: bold;
+}
+/* Меню переносит ссылки на новую строку, если не хватает места. */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    padding: 24px 0;
+    border-bottom: 1px solid #6e567e;
+}
+.menu a {
+    padding: 4px 0;
+    color: #f4edf9;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+.menu a:hover {
+    color: #ffcca6;
+    border-bottom-color: #ffcca6;
+}
+/* Разделы и карточки настроения. */
+.section {
+    padding: 42px 0;
+    border-bottom: 1px solid #6e567e;
+}
+.intro {
+    max-width: 820px;
+    font-size: 20px;
+}
+.row {
+    display: flex;
+    gap: 22px;
+    margin-top: 28px;
+}
+.mood-card {
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+    background: #34273f;
+    border-radius: 14px;
+    border: 1px solid #6e567e;
+}
+.mood-card:hover {
+    background: #44304f;
+    border-color: #c7a4ec;
+}
+.emoji {
+    font-size: 43px;
+    margin-bottom: 16px;
+}
+.mood-card p:last-child, .artist-card p:last-child {
+    margin-bottom: 0;
+}
+/* Светлая полка с карточками исполнителей. */
+.artists-section {
+    margin-top: 36px;
+    padding: 36px;
+    background: #f3dfd1;
+    color: #442c3e;
+    border-bottom: 0;
+}
+.artists-section .label {
+    color: #764b65;
+}
+.artist-card {
+    flex: 1;
+    min-width: 0;
+    padding: 22px;
+    background: #fff6f0;
+    border-bottom: 5px solid #a275ae;
+}
+.artist-card:hover {
+    box-shadow: 0 5px 0 #d2abbc;
+}
+.artist-emoji {
+    width: 85px;
+    padding: 10px;
+    background: #e5cdea;
+    border-radius: 50%;
+    font-size: 40px;
+    text-align: center;
+}
+/* Список песен. Номер и описание находятся в одной строке. */
+.song-list {
+    margin-top: 28px;
+    padding: 0 24px;
+    background: #dfcef0;
+    color: #35223e;
+}
+.song {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid #a98ebd;
+}
+.song:last-child {
+    border-bottom: 0;
+}
+.song-number {
+    margin: 0;
+    font-size: 28px;
+    color: #654077;
+    font-weight: bold;
+}
+.song-text {
+    flex: 1;
+    min-width: 0;
+}
+.song-text p {
+    margin-bottom: 0;
+}
+.song-icon {
+    margin: 0;
+    font-size: 30px;
+}
+/* Галерея фотографий. */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 28px;
+}
+.photo-card {
+    flex: 1 1 28%;
+    min-width: 0;
+    padding: 13px;
+    background: #34273f;
+    border: 1px solid #6e567e;
+}
+.photo-card:hover {
+    border-color: #ffcca6;
+}
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.photo-card p {
+    margin: 16px 0 0;
+    font-size: 16px;
+}
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 28px 0;
+    font-size: 16px;
+}
+.footer p {
+    margin-bottom: 0;
+}
+.footer a:hover {
+    color: #ffcca6;
+}
+/* На небольшом экране карточки стоят друг под другом. */
+@media (max-width: 700px) {
+    body {
+        padding: 18px 14px;
+    }
+    h1 {
+        font-size: 37px;
+    }
+    h2 {
+        font-size: 29px;
+    }
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 28px;
+        padding: 26px 20px;
+    }
+    .album-cover {
+        padding: 22px;
+    }
+    .record {
+        width: 170px;
+        height: 170px;
+    }
+    .row, .gallery {
+        flex-direction: column;
+    }
+    .artists-section {
+        padding: 28px 20px;
+    }
+    .song-list {
+        padding: 0 18px;
+    }
+    .song {
+        gap: 14px;
+        align-items: flex-start;
+    }
+    .song-icon {
+        display: none;
+    }
+}
+
+/* Выставка ученических проектов. */
+.project-nav {
+    margin-bottom: 28px;
+    font-size: 16px;
+}
+h1, h2, h3, p, a {
+    overflow-wrap: break-word;
+}
+.main-artist {
+    flex: 2;
+}
+.gallery {
+    align-items: flex-start;
+}
+.photo-card {
+    flex: 0 1 47%;
+}
+@media (max-width: 900px) {
+    .row {
+        flex-direction: column;
+    }
+    h1 {
+        font-size: 42px;
+    }
+}
+@media (max-width: 700px) {
+    h1 {
+        font-size: 35px;
+    }
+    .photo-card {
+        flex: auto;
+        width: 100%;
+    }
+}

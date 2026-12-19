@@ -1,0 +1,440 @@
+/* Основные цвета и шрифт сайта. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 16px;
+    background-color: #f5edcb;
+    color: #383124;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px;
+    background-color: #fffdf4;
+    border-radius: 24px;
+}
+
+h1, h2, h3, h4, p {
+    margin-top: 0;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.25;
+}
+
+h2 {
+    margin-bottom: 16px;
+    font-size: 32px;
+}
+
+h3 {
+    margin-bottom: 14px;
+    font-size: 23px;
+}
+
+h4 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+a {
+    color: #795614;
+    text-underline-offset: 4px;
+}
+
+a:focus-visible {
+    outline: 3px solid #795614;
+    outline-offset: 5px;
+}
+
+/* Шапка: приветствие и карточка с домиком. */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 36px;
+    background-color: #ffe69a;
+    border-radius: 20px;
+}
+
+.header-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.label {
+    margin-bottom: 14px;
+    color: #795614;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.main-title {
+    margin-bottom: 20px;
+    font-size: 46px;
+}
+
+.subtitle {
+    max-width: 580px;
+    margin-bottom: 0;
+    font-size: 20px;
+}
+
+.header-card {
+    width: 225px;
+    padding: 24px 18px;
+    background-color: #fffdf4;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.header-emoji {
+    font-size: 90px;
+    line-height: 1.3;
+}
+
+.header-card p {
+    margin: 12px 0 0;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Все пункты меню остаются видимыми. */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 24px 0;
+}
+
+.menu a {
+    padding: 10px 19px;
+    border-radius: 12px;
+    background-color: #f5edcb;
+    color: #383124;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: #ffe69a;
+    text-decoration: underline;
+}
+
+/* Общий вид разделов. */
+.section {
+    margin-bottom: 24px;
+    padding: 28px;
+    border: 1px solid #e4d7ae;
+    border-radius: 18px;
+    background-color: #ffffff;
+}
+
+.section-description {
+    margin-bottom: 24px;
+    color: #6a5939;
+}
+
+/* Рассказ о себе и три коротких факта. */
+.about-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+.about-photo {
+    width: 230px;
+    flex-shrink: 0;
+    padding: 25px 16px;
+    border: 1px solid #c6ad63;
+    border-radius: 16px;
+    background-color: #fffdf4;
+    text-align: center;
+}
+
+.about-emoji {
+    font-size: 74px;
+    line-height: 1.4;
+}
+
+.about-photo p {
+    margin: 12px 0 0;
+    font-size: 16px;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.fact-card {
+    flex: 1;
+    min-width: 150px;
+    padding: 18px;
+    border-radius: 12px;
+    background-color: #fff1c1;
+}
+
+.fact-card p {
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+/* Семья и увлечения. Высота карточек зависит от текста. */
+.cards-row {
+    display: flex;
+    gap: 18px;
+}
+
+.person-card, .hobby-card {
+    flex: 1;
+    min-width: 0;
+    padding: 24px;
+    border-radius: 16px;
+}
+
+.person-card {
+    background-color: #fff0c1;
+}
+
+.hobby-card {
+    background-color: #eaf0dc;
+}
+
+.card-emoji {
+    margin-bottom: 16px;
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.person-card p, .hobby-card p {
+    margin-bottom: 0;
+}
+
+/* Два ряда галереи, в каждом по три изображения. */
+.gallery-row {
+    display: flex;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.photo-card {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #e4d7ae;
+    border-radius: 14px;
+    background-color: #fffdf4;
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.photo-card p {
+    margin: 12px 5px 4px;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Подпись автора. */
+.footer {
+    padding: 14px 12px 6px;
+    text-align: center;
+}
+
+.footer p {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.footer a {
+    font-size: 16px;
+}
+
+/* На телефоне карточки располагаются друг под другом. */
+@media (max-width: 800px) {
+    body {
+        padding: 12px;
+    }
+
+    .page {
+        padding: 14px;
+        border-radius: 18px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 24px;
+    }
+
+    .main-title {
+        font-size: 34px;
+    }
+
+    .header-card {
+        width: 100%;
+    }
+
+    .header-emoji {
+        font-size: 68px;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu a {
+        padding: 9px 12px;
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .about-row, .cards-row, .gallery-row {
+        flex-direction: column;
+    }
+
+    .about-photo {
+        width: 100%;
+    }
+
+    .facts {
+        flex-direction: column;
+    }
+
+    .person-card, .hobby-card {
+        padding: 22px;
+    }
+
+}
+
+/* Карточки реагируют на наведение. */
+.person-card:hover, .hobby-card:hover, .photo-card:hover {
+    box-shadow: 0 5px 12px #e5d8a8;
+}
+
+/* Ссылка на общую выставку и гибкое размещение карточек. */
+.all-projects {
+    display: inline-block;
+    margin: 0 0 22px;
+    font-size: 16px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.header-card {
+    max-width: 100%;
+}
+
+.cards-row {
+    flex-wrap: wrap;
+}
+
+.person-card, .hobby-card {
+    flex: 1 1 250px;
+}
+
+.fact-card {
+    min-width: 0;
+    flex: 1 1 150px;
+}
+
+@media (max-width: 800px) {
+    .person-card, .hobby-card, .fact-card {
+        flex-basis: auto;
+    }
+}
+
+@media (max-width: 380px) {
+    .header {
+        padding: 20px 16px;
+    }
+
+    .main-title {
+        font-size: 30px;
+    }
+
+    .section {
+        padding: 18px 14px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .person-card, .hobby-card {
+        padding: 20px 16px;
+    }
+}
+
+/* Один большой рассказ об актёрском мастерстве. */
+.theatre-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 26px;
+    border-radius: 16px;
+    background: #eaf0dc;
+}
+
+.theatre-card > div {
+    min-width: 0;
+}
+
+.theatre-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Фотографии сохраняют исходные пропорции. */
+.gallery-row {
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.photo-card {
+    flex: 1 1 220px;
+    max-width: 32%;
+}
+
+@media (max-width: 800px) {
+    .theatre-card {
+        flex-direction: column;
+        gap: 8px;
+        padding: 22px;
+    }
+
+    .photo-card {
+        flex-basis: auto;
+        width: 100%;
+        max-width: 100%;
+    }
+}

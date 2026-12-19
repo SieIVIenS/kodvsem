@@ -1,0 +1,300 @@
+/* Размеры включают внутренние отступы и рамки. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #eef2f3;
+    color: #213c43;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-top: 10px solid #087c83;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #087078;
+    font-size: 16px;
+    text-underline-offset: 4px;
+}
+
+/* Шапка: большой заголовок и цветная открытка. */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 0 40px;
+}
+
+.header-text {
+    flex: 2;
+    min-width: 0;
+}
+
+.label {
+    color: #087078;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.main-title {
+    font-size: 56px;
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin: 20px 0;
+}
+
+.subtitle {
+    font-size: 21px;
+    max-width: 560px;
+}
+
+.header-card {
+    flex: 1;
+    min-width: 0;
+    padding: 24px 16px;
+    background: #d9f2f0;
+    text-align: center;
+    border-bottom: 7px solid #087c83;
+}
+
+.header-emoji {
+    font-size: 94px;
+    margin: 0;
+}
+
+.header-card-text {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+/* Меню похоже на оглавление путеводителя. */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    padding: 18px 0;
+    border-top: 2px solid #213c43;
+    border-bottom: 2px solid #213c43;
+}
+
+.menu-link {
+    min-width: 0;
+    color: #213c43;
+    text-decoration: none;
+    padding: 6px 0;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 3px solid transparent;
+}
+
+.menu-link:hover {
+    color: #087078;
+    border-bottom-color: #087c83;
+}
+
+a:focus-visible {
+    outline: 3px solid #d4492b;
+    outline-offset: 5px;
+}
+
+/* Разделы разделены тонкими линиями. */
+.section {
+    padding: 44px 0;
+    border-bottom: 1px solid #c9d6d8;
+    scroll-margin-top: 20px;
+}
+
+.section-label {
+    color: #087078;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.section-title {
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 0 0 24px;
+}
+
+.text {
+    font-size: 20px;
+}
+
+.about-block {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.about-photo {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 15px;
+    background: #fff0db;
+    text-align: center;
+}
+
+.big-emoji {
+    font-size: 100px;
+    margin: 0;
+}
+
+.small-text {
+    font-size: 17px;
+}
+
+.about-text {
+    flex: 2;
+    min-width: 0;
+}
+
+/* Любимое место и маршрут прогулки. */
+.place-card {
+    min-width: 0;
+    padding: 22px 24px;
+    border-top: 4px solid #087c83;
+    background: #f2f8f8;
+}
+
+.place-card:hover {
+    background: #e4f4f2;
+}
+
+.place-card p:last-child {
+    margin-bottom: 0;
+}
+
+.card-emoji {
+    font-size: 52px;
+    margin: 0 0 12px;
+}
+
+.cards-row {
+    display: flex;
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.card-title {
+    font-size: 23px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+.card-text {
+    font-size: 18px;
+    margin: 0;
+}
+
+.walk-section {
+    background: #fff4e5;
+    padding: 34px 24px;
+    margin-top: 34px;
+    border-bottom: 0;
+}
+
+.walk-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.step-number {
+    color: #b64425;
+    font-size: 42px;
+    line-height: 1;
+    font-weight: bold;
+    margin: 0 0 16px;
+}
+
+.closing-text {
+    margin: 30px 0 0;
+    padding-top: 24px;
+    border-top: 1px solid #dbc8ac;
+    font-size: 20px;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 30px;
+}
+
+.footer-text {
+    min-width: 0;
+    font-size: 18px;
+}
+
+.footer a {
+    min-width: 0;
+    color: #087078;
+    font-size: 16px;
+    text-underline-offset: 4px;
+}
+
+/* На планшете длинные описания располагаются в один столбец. */
+@media (max-width: 900px) {
+    .cards-row {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .page {
+        padding: 30px;
+    }
+}
+
+/* На телефоне все блоки становятся друг под другом. */
+@media (max-width: 700px) {
+    .page {
+        margin: 0;
+        padding: 24px 18px;
+    }
+
+    .header, .about-block {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .header {
+        gap: 20px;
+    }
+
+    .header-text, .header-card, .about-photo, .about-text {
+        width: 100%;
+    }
+
+    .main-title {
+        font-size: 40px;
+        letter-spacing: -1px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+
+    .section {
+        padding: 32px 0;
+    }
+
+    .walk-section {
+        padding: 24px 18px;
+    }
+}

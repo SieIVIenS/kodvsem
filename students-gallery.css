@@ -1,0 +1,26 @@
+/* Gallery of the participants' completed projects. */
+.student-collection { max-width: 1280px; margin: 0 auto; }
+.student-eyebrow { color: #155e87; font-size: .76rem; font-weight: 700; letter-spacing: .08em; margin-bottom: 14px; }
+.student-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; }
+.student-count { border-radius: 30px; background: #e8f3fa; color: #1b597d; padding: 6px 14px; font-size: .88rem; white-space: nowrap; }
+.student-collection .introtext { max-width: 78ch; margin-top: 20px; line-height: 1.65; }
+.student-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px 22px; margin-top: 32px; }
+.student-card { min-width: 0; border: 1px solid #d5e0e8; border-radius: 16px; overflow: hidden; background: #fff; }
+.student-card-link { display: flex; flex-direction: column; height: 100%; color: #152f42; text-decoration: none; }
+.student-card-link:hover { text-decoration: none; background: #fafcfe; }
+.student-card:focus-within { outline: 3px solid #934600; outline-offset: 4px; }
+.student-card-link:focus-visible { outline: none; box-shadow: none; }
+.student-preview { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 3/2; background: var(--project-tint); border-bottom: 5px solid var(--project-accent); overflow: hidden; }
+.student-preview img { width: 100%; height: 100%; object-fit: contain; }
+.student-preview-text { flex-direction: column; gap: 12px; padding: 24px; text-align: center; }
+.student-symbol { font-size: 4.1rem; line-height: 1.1; }
+.student-preview-title { max-width: 19ch; font-size: 1.2rem; font-weight: 700; line-height: 1.2; }
+.student-card-body { display: flex; flex-direction: column; flex: 1; padding: 21px; }
+.student-theme { color: #476074; font-size: .76rem; line-height: 1.35; margin-bottom: 10px; }
+.student-card .student-card-body h2 { font-size: 1.35rem; letter-spacing: -.025em; line-height: 1.2; overflow-wrap: anywhere; margin: 0 0 12px; }
+.student-author { font-size: .94rem; font-weight: 700; line-height: 1.45; }
+.student-description { margin-top: 12px; font-size: .9rem; color: #486070; line-height: 1.5; }
+.student-open { display: flex; align-items: center; justify-content: space-between; gap: 15px; color: #086092; min-height: 44px; margin-top: auto; padding-top: 22px; font-size: .93rem; font-weight: 700; }
+.student-card-link:hover .student-open { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 1180px) { .student-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 560px) { .student-grid { grid-template-columns: minmax(0,1fr); gap: 22px; } .student-card-body { padding: 20px; } .student-heading { gap: 12px; } .student-collection .introtext { margin-top: 16px; } }

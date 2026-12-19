@@ -1,0 +1,374 @@
+/* Основные настройки страницы */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #10162c;
+    color: #f4f6ff;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+}
+a {
+    color: inherit;
+    text-underline-offset: 5px;
+}
+a:focus-visible {
+    outline: 3px solid #ffe39c;
+    outline-offset: 5px;
+}
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+h1, h2, h3, p, figure {
+    margin-top: 0;
+}
+h1, h2, h3, p, a, figcaption {
+    overflow-wrap: break-word;
+}
+h1, h2, h3 {
+    line-height: 1.2;
+}
+h1 {
+    font-size: 3.5rem;
+    letter-spacing: -1px;
+    margin-bottom: 25px;
+}
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 18px;
+}
+h3 {
+    font-size: 1.4rem;
+    margin-bottom: 14px;
+}
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Переход к другим ученическим работам */
+.project-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px 24px;
+    padding-top: 24px;
+    color: #d5dff7;
+    font-size: 16px;
+}
+.project-bar a:hover, .footer a:hover, .back-link:hover {
+    color: #ffe39c;
+}
+
+/* Название и меню */
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #526185;
+}
+.logo {
+    min-width: 0;
+    font-family: monospace;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+.logo span {
+    color: #ffe39c;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    min-width: 0;
+}
+nav a {
+    color: #d5dff7;
+    font-size: 1rem;
+    text-decoration: none;
+}
+nav a:hover {
+    color: #ffe39c;
+    text-decoration: underline;
+}
+
+/* Первый экран */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding-top: 60px;
+    padding-bottom: 40px;
+}
+.hero-text {
+    flex: 1;
+    min-width: 0;
+}
+.eyebrow {
+    margin-bottom: 20px;
+    color: #adc7ff;
+    font-family: monospace;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+.intro {
+    color: #d5dff7;
+    margin-bottom: 30px;
+}
+.button {
+    display: inline-block;
+    padding: 14px 22px;
+    border-radius: 12px;
+    background: #d6e4ff;
+    color: #16213e;
+    font-weight: bold;
+    text-decoration: none;
+}
+.button:hover {
+    background: #ffe39c;
+}
+.hero-panel {
+    flex: 1;
+    min-width: 0;
+    padding: 45px 25px;
+    border: 1px solid #91a7df;
+    border-radius: 90px 28px 90px 28px;
+    background: #202c50;
+    text-align: center;
+}
+.hero-emoji {
+    display: block;
+    margin-bottom: 24px;
+    font-size: 5rem;
+    line-height: 1.4;
+}
+.panel-label {
+    margin-bottom: 10px;
+    color: #ffe39c;
+    font-family: monospace;
+}
+.hero-panel p:last-child {
+    margin-bottom: 0;
+    color: #d5dff7;
+}
+
+/* История автора */
+.section {
+    padding-top: 50px;
+    padding-bottom: 35px;
+    scroll-margin-top: 24px;
+}
+.section-heading {
+    max-width: 780px;
+    margin-bottom: 30px;
+}
+.about-panel {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 32px;
+    border: 1px solid #6b7ea8;
+    border-radius: 28px;
+}
+.about-text {
+    min-width: 0;
+}
+.section-emoji {
+    display: block;
+    flex-shrink: 0;
+    font-size: 4rem;
+    line-height: 1.3;
+}
+.about-panel p {
+    margin-bottom: 0;
+    color: #d5dff7;
+}
+
+/* Карточки */
+.planet-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+.planet-card {
+    flex: 1 1 270px;
+    min-width: 0;
+    padding: 28px;
+    border: 1px solid #667da9;
+    border-radius: 28px;
+    background: #1b2542;
+}
+.card-emoji {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 3.5rem;
+    line-height: 1.4;
+}
+.planet-label {
+    margin-bottom: 18px;
+    color: #ffe39c;
+    font-family: monospace;
+    font-size: 1rem;
+}
+.planet-card p:last-child {
+    margin-bottom: 0;
+    color: #d5dff7;
+}
+
+/* План автора */
+.mission-panel {
+    display: flex;
+    gap: 50px;
+    padding: 42px;
+    border-radius: 30px;
+    background: #dce7ff;
+    color: #16213e;
+}
+.mission-title {
+    flex: 1;
+    min-width: 0;
+}
+.mission-title .eyebrow {
+    color: #3d4e78;
+}
+.mission-title .section-emoji {
+    margin-bottom: 20px;
+}
+.destination {
+    margin-bottom: 0;
+    font-size: 1.5rem;
+}
+.mission-list {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding-left: 25px;
+}
+.mission-list li {
+    padding-left: 10px;
+    margin-bottom: 26px;
+}
+.mission-list li::marker {
+    color: #445789;
+    font-family: monospace;
+    font-weight: bold;
+}
+.mission-list h3 {
+    margin-bottom: 8px;
+    font-size: 1.25rem;
+}
+.mission-list p, .mission-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* Фотографии и иллюстрации */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-bottom: 28px;
+}
+.gallery-item {
+    flex: 1 1 280px;
+    min-width: 0;
+    margin: 0;
+    padding: 18px;
+    border: 1px solid #667da9;
+    border-radius: 22px;
+    background: #1b2542;
+}
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+.gallery-item figcaption {
+    color: #d5dff7;
+    font-size: 1rem;
+}
+.planet-card:hover, .gallery-item:hover {
+    border-color: #ffe39c;
+    background: #222f50;
+}
+.back-link {
+    font-size: 1rem;
+}
+
+/* Подпись автора */
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px 25px;
+    margin-top: 35px;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    border-top: 1px solid #526185;
+    color: #d5dff7;
+    font-size: 16px;
+}
+.footer p {
+    margin: 0;
+}
+
+/* На небольшом экране широкие блоки идут друг под другом. */
+@media (max-width: 850px) {
+    .hero, .mission-panel {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 28px;
+    }
+    .hero {
+        padding-top: 40px;
+    }
+    .hero-panel {
+        padding: 35px 20px;
+    }
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+    h2 {
+        font-size: 1.8rem;
+    }
+    .header {
+        align-items: flex-start;
+    }
+    .hero-emoji {
+        font-size: 4rem;
+    }
+    .section {
+        padding-top: 32px;
+        padding-bottom: 20px;
+    }
+    .about-panel {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 25px;
+    }
+    .planet-list, .gallery {
+        flex-direction: column;
+    }
+    .planet-card, .gallery-item {
+        flex-basis: auto;
+    }
+    .mission-panel {
+        padding: 28px;
+    }
+    .footer {
+        flex-direction: column;
+    }
+}
