@@ -94,12 +94,7 @@
         if (!current) return 'Загружаем голосование…';
         if (!current.open) return 'Голосование завершено. Спасибо за поддержку ребят!';
         var used = current.selected.length;
-        var remaining = current.limit - used;
-        var message = 'Выбрано ' + used + ' из ' + current.limit + '.';
-        if (remaining === 0) {
-            return message + ' Чтобы выбрать другую работу, отмените один из своих голосов.';
-        }
-        return message + ' Можно поддержать ещё ' + remaining + (remaining === 1 ? ' работу.' : ' работы.');
+        return 'Выбрано ' + used + ' из ' + current.limit + '.';
     }
 
     function applyState(data) {
