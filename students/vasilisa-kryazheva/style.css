@@ -1,0 +1,66 @@
+/* Городской путеводитель: тема 05-city. */
+* { box-sizing: border-box; }
+body { margin: 0; background: #edf2f3; color: #233b42; font-family: Arial, sans-serif; font-size: 18px; line-height: 1.6; }
+.page { max-width: 1100px; margin: 30px auto; padding: 36px 40px; background: white; border-top: 10px solid #8a5836; }
+a { color: #8a5836; text-underline-offset: 4px; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #b64725; outline-offset: 5px; }
+.back-link { display: inline-block; margin-bottom: 24px; font-size: 16px; }
+.header { display: flex; align-items: center; gap: 36px; padding: 10px 0 36px; }
+.header-text { flex: 1.2; min-width: 0; }
+.label, .section-label { color: #8a5836; font-size: 15px; font-weight: bold; margin: 0 0 10px; }
+.main-title { font-size: 52px; line-height: 1.12; letter-spacing: -1.5px; margin: 18px 0; overflow-wrap: anywhere; }
+.subtitle { font-size: 21px; }
+.author-line, .city-line { font-size: 16px; margin: 8px 0; }
+.header-card { flex: 1; min-width: 0; margin: 0; background: #f7efe6; border-bottom: 6px solid #8a5836; }
+.header-photo { display: block; width: 100%; height: auto; max-height: 370px; object-fit: contain; }
+.header-card figcaption { padding: 12px 16px; font-size: 16px; }
+.menu { display: flex; flex-wrap: wrap; gap: 8px 26px; padding: 15px 0; border-top: 2px solid #233b42; border-bottom: 2px solid #233b42; }
+.menu a { padding: 6px 0; color: #233b42; text-decoration: none; font-weight: bold; }
+.menu a:hover { color: #8a5836; text-decoration: underline; }
+.section { padding: 40px 0; border-bottom: 1px solid #ccd8db; scroll-margin-top: 20px; }
+.section-title { font-size: 34px; line-height: 1.2; margin: 0 0 22px; overflow-wrap: anywhere; }
+.text { font-size: 20px; max-width: 78ch; }
+.facts, .cards-row, .gallery-row { display: flex; gap: 22px; }
+.facts { margin-top: 28px; flex-wrap: wrap; }
+.fact-card { flex: 1 1 180px; padding: 16px 18px; background: #f7efe6; border-left: 4px solid #8a5836; }
+.fact-label { margin: 0 0 4px; font-size: 14px; color: #8a5836; font-weight: bold; }
+.fact-text { margin: 0; font-size: 17px; }
+.place-card, .walk-card, .photo-card { flex: 1; min-width: 0; }
+.place-card { border-bottom: 3px solid #8a5836; padding-bottom: 12px; }
+.place-image { display: block; width: 100%; height: 210px; object-fit: contain; background: #f7efe6; }
+.card-title { font-size: 23px; line-height: 1.25; margin: 18px 0 12px; overflow-wrap: anywhere; }
+.card-text { font-size: 17px; }
+.walk-section { background: #f7efe6; padding: 32px 26px; margin-top: 32px; }
+.step-number { margin: 0; font-size: 44px; font-weight: bold; color: #8a5836; line-height: 1; }
+.walk-note { font-size: 16px; margin-bottom: 26px; }
+.photo-card { margin: 0; }
+.photo-link { display: block; }
+.photo { display: block; width: 100%; height: 245px; object-fit: contain; background: #f7efe6; }
+.photo-card figcaption { margin-top: 10px; font-size: 16px; }
+.sources { margin-top: 32px; padding: 20px; background: #f5f7f7; font-size: 15px; }
+.sources summary { cursor: pointer; font-size: 17px; font-weight: bold; }
+.sources h3 { font-size: 18px; margin-bottom: 8px; }
+.sources ul { padding-left: 22px; }
+.sources li { margin-bottom: 8px; overflow-wrap: anywhere; }
+.footer { display: flex; flex-wrap: wrap; gap: 16px 30px; justify-content: space-between; align-items: center; padding-top: 28px; font-size: 16px; }
+.footer p { margin: 5px 0; }
+@media (max-width: 900px) {
+ .page { padding: 30px; }
+ .main-title { font-size: 42px; }
+ .cards-row { flex-direction: column; }
+ .place-image { height: auto; max-height: 340px; }
+ .walk-card { padding: 10px 0; }
+}
+@media (max-width: 700px) {
+ .page { margin: 0; padding: 24px 18px; }
+ .header, .gallery-row { flex-direction: column; align-items: stretch; }
+ .header { gap: 24px; }
+ .main-title { font-size: 39px; }
+ .section-title { font-size: 28px; }
+ .section { padding: 30px 0; }
+ .walk-section { padding: 26px 18px; }
+ .photo { height: auto; max-height: 420px; }
+ .menu { gap: 8px 18px; font-size: 16px; }
+ .text { font-size: 18px; }
+ .sources { padding: 16px; }
+}

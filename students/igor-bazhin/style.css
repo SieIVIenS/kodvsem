@@ -1,0 +1,495 @@
+/* Размеры включают внутренние отступы и рамки. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #eef2f3;
+    color: #213c43;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-top: 10px solid #087c83;
+}
+
+/* Шапка: большой заголовок и фотография города. */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 0 40px;
+}
+
+.header-text {
+    width: 55%;
+}
+
+.label {
+    color: #087078;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.main-title {
+    font-size: 56px;
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin: 20px 0;
+}
+
+.subtitle {
+    font-size: 21px;
+    max-width: 560px;
+}
+
+.header-card {
+    width: 41%;
+    padding: 0 0 12px;
+    background: #d9f2f0;
+    text-align: center;
+    border-bottom: 7px solid #087c83;
+}
+
+.header-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.header-card-text {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 12px 16px 0;
+}
+
+/* Меню похоже на оглавление путеводителя. */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    padding: 18px 0;
+    border-top: 2px solid #213c43;
+    border-bottom: 2px solid #213c43;
+}
+
+.menu-link {
+    color: #213c43;
+    text-decoration: none;
+    padding: 6px 0;
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 3px solid transparent;
+}
+
+.menu-link:hover {
+    color: #087078;
+    border-bottom-color: #087c83;
+}
+
+a:focus-visible {
+    outline: 3px solid #d4492b;
+    outline-offset: 5px;
+}
+
+/* Разделы разделены линиями, а не крупными рамками. */
+.section {
+    padding: 44px 0;
+    border-bottom: 1px solid #c9d6d8;
+    scroll-margin-top: 20px;
+}
+
+.section-label {
+    color: #087078;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.section-title {
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 0 0 24px;
+}
+
+.text {
+    font-size: 20px;
+}
+
+.about-block {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.about-photo {
+    width: 30%;
+    padding: 0 0 12px;
+    background: #fff0db;
+    text-align: center;
+}
+
+.about-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.small-text {
+    font-size: 17px;
+    margin: 12px 15px 0;
+}
+
+.about-text {
+    width: 70%;
+}
+
+.facts {
+    display: flex;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.fact-card {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 8px;
+    text-align: center;
+    background: #eef8f7;
+}
+
+.fact-image {
+    display: block;
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin: 0 auto;
+}
+
+.fact-text {
+    font-size: 16px;
+    margin: 8px 0 0;
+}
+
+/* Карточки с любимыми местами и маршрутом. */
+.cards-row {
+    display: flex;
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.place-card {
+    flex: 1;
+    min-width: 0;
+    padding: 22px 18px;
+    border-top: 4px solid #087c83;
+    background: #f2f8f8;
+}
+
+.place-image {
+    display: block;
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    margin: 0 0 18px;
+}
+
+.card-title {
+    font-size: 23px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+.card-text {
+    font-size: 18px;
+    margin: 0;
+}
+
+.walk-section {
+    background: #fff4e5;
+    padding: 34px 24px;
+    margin-top: 34px;
+    border-bottom: 0;
+}
+
+.walk-card {
+    flex: 1;
+    min-width: 0;
+    padding-right: 12px;
+}
+
+.step-number {
+    color: #b64425;
+    font-size: 42px;
+    line-height: 1;
+    font-weight: bold;
+    margin: 0 0 16px;
+}
+
+/* Галерея: местные файлы из папки images. */
+.gallery-row {
+    display: flex;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.photo-card {
+    flex: 1;
+    min-width: 0;
+    border-bottom: 2px solid #087c83;
+}
+
+.photo {
+    display: block;
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    background: #d9f2f0;
+}
+
+.photo-text {
+    font-size: 17px;
+    margin: 12px 0 16px;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 30px;
+}
+
+.footer-text {
+    font-size: 18px;
+}
+
+.footer a {
+    color: #087078;
+    font-size: 16px;
+}
+
+.photo-credits {
+    margin-top: 24px;
+    color: #435b60;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.photo-credits summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.photo-credits summary:focus-visible {
+    outline: 3px solid #d4492b;
+    outline-offset: 5px;
+}
+
+.photo-credits ul {
+    padding-left: 22px;
+}
+
+.photo-credits li {
+    margin: 6px 0;
+}
+
+.photo-credits a {
+    color: #087078;
+    text-underline-offset: 3px;
+}
+
+/* На узком экране блоки становятся друг под другом. */
+@media (max-width: 700px) {
+    .page {
+        margin: 0;
+        padding: 24px 18px;
+    }
+
+    .header, .about-block, .cards-row, .gallery-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .header {
+        gap: 20px;
+    }
+
+    .header-text, .header-card, .about-photo, .about-text {
+        width: 100%;
+    }
+
+    .main-title {
+        font-size: 40px;
+        letter-spacing: -1px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+
+    .facts {
+        flex-direction: column;
+    }
+
+    .fact-card {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 12px 18px;
+        text-align: left;
+    }
+
+    .fact-text {
+        margin: 0;
+    }
+
+    .fact-image {
+        margin: 0;
+    }
+
+    .section {
+        padding: 32px 0;
+    }
+
+    .walk-section {
+        padding: 24px 18px;
+    }
+
+    .photo {
+        height: 220px;
+    }
+
+}
+
+/* Карточки реагируют на наведение. */
+.place-card:hover, .photo-card:hover {
+    background: #e4f4f2;
+}
+
+/* Ссылка на общую выставку. */
+.back-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #087078;
+    font-size: 16px;
+    text-underline-offset: 4px;
+}
+
+.back-link:hover {
+    color: #b64425;
+}
+
+/* Длинные названия и тексты не расширяют страницу. */
+.header-text, .header-card, .about-photo, .about-text, .menu-link, .footer-text {
+    min-width: 0;
+}
+
+.main-title, .section-title, .card-title, .card-text, .text, .fact-text, .photo-text, .subtitle, .footer-text {
+    overflow-wrap: anywhere;
+}
+
+.about-photo {
+    flex-shrink: 0;
+    width: 25%;
+}
+
+.about-text {
+    flex: 1;
+    width: auto;
+}
+
+.facts {
+    flex-wrap: wrap;
+}
+
+.fact-card {
+    flex: 1 1 180px;
+}
+
+.photo {
+    height: 245px;
+    object-fit: contain;
+    background: #eef8f7;
+}
+
+.gallery-row.two-photos .photo {
+    height: 320px;
+}
+
+.author-line {
+    color: #087078;
+    font-size: 16px;
+    margin: 22px 0 0;
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+    .cards-row {
+        flex-direction: column;
+    }
+
+    .main-title {
+        font-size: 46px;
+    }
+
+    .page {
+        padding: 32px;
+    }
+}
+
+@media (max-width: 700px) {
+    .about-photo, .about-text {
+        width: 100%;
+    }
+
+    .fact-card {
+        flex: auto;
+    }
+
+    .photo, .gallery-row.two-photos .photo {
+        height: auto;
+    }
+
+    .place-image {
+        height: auto;
+    }
+}
+
+/* Факты и ссылки городского путеводителя. */
+.fact-value {
+    margin: 0 0 8px;
+    color: #087078;
+    font-weight: bold;
+    font-size: 22px;
+    overflow-wrap: anywhere;
+}
+.source-list {
+    padding-left: 22px;
+}
+.source-list li {
+    margin: 10px 0;
+}
+.source-list a {
+    color: #087078;
+    overflow-wrap: anywhere;
+    text-underline-offset: 3px;
+}
+.portrait-image {
+    object-fit: contain;
+    background: #e4f0ef;
+}
+@media (max-width: 700px) {
+    .fact-value {
+        margin: 0;
+    }
+}

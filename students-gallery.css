@@ -24,3 +24,11 @@
 .student-card-link:hover .student-open { text-decoration: underline; text-underline-offset: .2em; }
 @media (max-width: 1180px) { .student-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 560px) { .student-grid { grid-template-columns: minmax(0,1fr); gap: 22px; } .student-card-body { padding: 20px; } .student-heading { gap: 12px; } .student-collection .introtext { margin-top: 16px; } }
+
+/* Город автора в каталоге учебных работ. */
+.student-city {
+    margin: -4px 0 12px;
+    color: #526671;
+    font-size: 15px;
+    line-height: 1.5;
+}
