@@ -6,7 +6,7 @@
     <meta name="robots" content="noindex, nofollow">
     <meta name="description" content="Мой город — Санкт-Петербург. Площади, крепость и Нева: знакомство с историческим центром Петербурга. Учебный проект: Планкина Лидия.">
     <title>Мой город — Санкт-Петербург — Планкина Лидия</title>
-    <link rel="stylesheet" href="style.css?v=cities-1">
+    <link rel="stylesheet" href="style.css?v=individual-1">
 </head>
 <body>
     <div class="page" id="top">
@@ -25,7 +25,7 @@
             </figure>
         </header>
         <nav class="menu" aria-label="Разделы путеводителя">
-            <a href="#about">О городе</a><a href="#places">Интересные места</a><a href="#walk">Знакомство</a><a href="#gallery">Фотоальбом</a>
+            <a class="menu-first" href="#about">О городе</a><a href="#places">Интересные места</a><a href="#walk">Знакомство</a><a class="menu-last" href="#gallery">Фотоальбом</a>
         </nav>
         <main>
         <section class="section" id="about">
@@ -34,29 +34,29 @@
             <p class="text">Санкт-Петербург стоит на Неве. Его историю удобно изучать по зданиям и памятникам: они рассказывают, как появился и менялся город.</p>
             <p class="text">Знакомство начнётся с Дворцовой площади. Затем можно узнать о Петропавловской крепости и рассмотреть Медного всадника — памятник Петру I.</p>
             <div class="facts">
-                <div class="fact-card"><p class="fact-label">Река</p><p class="fact-text">Нева</p></div>
-                <div class="fact-card"><p class="fact-label">Начало истории</p><p class="fact-text">Петропавловская крепость, 1703 год</p></div>
-                <div class="fact-card"><p class="fact-label">Главная площадь</p><p class="fact-text">Дворцовая</p></div>
+                <div class="fact-card fact-first"><p class="fact-label">Река</p><p class="fact-text">Нева</p></div>
+                <div class="fact-card fact-middle"><p class="fact-label">Начало истории</p><p class="fact-text">Петропавловская крепость, 1703 год</p></div>
+                <div class="fact-card fact-last"><p class="fact-label">Главная площадь</p><p class="fact-text">Дворцовая</p></div>
             </div>
         </section>
         <section class="section" id="places">
             <p class="section-label">02 / детали города</p>
             <h2 class="section-title">Три места для открытия</h2>
             <div class="cards-row">
-                <article class="place-card">
-                    <img class="place-image" src="images/city-01.jpg" alt="Дворцовая площадь, Александровская колонна и Зимний дворец" width="1200" height="576" loading="lazy" decoding="async">
+                <article class="place-card place-first">
+                    <img class="place-image" src="images/city-01.jpg" alt="Дворцовая площадь, Александровская колонна и Зимний дворец" width="1200" height="576" loading="lazy" decoding="async"><div class="place-description">
                     <h3 class="card-title">Дворцовая площадь</h3>
-                    <p class="card-text">В центре площади стоит Александровская колонна. С одной стороны находится Зимний дворец, а с другой — здание Главного штаба с большой аркой. Вместе они образуют узнаваемый городской ансамбль.</p>
+                    <p class="card-text">В центре площади стоит Александровская колонна. С одной стороны находится Зимний дворец, а с другой — здание Главного штаба с большой аркой. Вместе они образуют узнаваемый городской ансамбль.</p></div>
                 </article>
-                <article class="place-card">
-                    <img class="place-image" src="images/city-02.jpg" alt="Стены Петропавловской крепости и река Нева" width="1200" height="800" loading="lazy" decoding="async">
+                <article class="place-card place-middle">
+                    <img class="place-image" src="images/city-02.jpg" alt="Стены Петропавловской крепости и река Нева" width="1200" height="800" loading="lazy" decoding="async"><div class="place-description">
                     <h3 class="card-title">Петропавловская крепость</h3>
-                    <p class="card-text">Крепость заложили на Заячьем острове в 1703 году. С неё началась история Петербурга. Над крепостными стенами поднимается высокий шпиль Петропавловского собора.</p>
+                    <p class="card-text">Крепость заложили на Заячьем острове в 1703 году. С неё началась история Петербурга. Над крепостными стенами поднимается высокий шпиль Петропавловского собора.</p></div>
                 </article>
-                <article class="place-card">
-                    <img class="place-image" src="images/city-03.jpg" alt="Памятник Петру I «Медный всадник» в Санкт-Петербурге" width="1200" height="798" loading="lazy" decoding="async">
+                <article class="place-card place-last">
+                    <img class="place-image" src="images/city-03.jpg" alt="Памятник Петру I «Медный всадник» в Санкт-Петербурге" width="1200" height="798" loading="lazy" decoding="async"><div class="place-description">
                     <h3 class="card-title">Медный всадник</h3>
-                    <p class="card-text">На Сенатской площади установлен памятник Петру I. Его создал скульптор Этьен-Морис Фальконе. Название «Медный всадник» связано с одноимённой поэмой Александра Пушкина.</p>
+                    <p class="card-text">На Сенатской площади установлен памятник Петру I. Его создал скульптор Этьен-Морис Фальконе. Название «Медный всадник» связано с одноимённой поэмой Александра Пушкина.</p></div>
                 </article>
             </div>
         </section>
@@ -75,9 +75,9 @@
             <h2 class="section-title">Три узнаваемых вида Петербурга</h2>
             <p class="text">Нажми на фотографию, чтобы рассмотреть её крупнее.</p>
             <div class="gallery-row">
-                <figure class="photo-card"><a class="photo-link" href="images/city-01.jpg" aria-label="Открыть фото: Дворцовая площадь"><img class="photo" src="images/city-01.jpg" alt="Дворцовая площадь, Александровская колонна и Зимний дворец" width="1200" height="576" loading="lazy" decoding="async"></a><figcaption>Дворцовая площадь</figcaption></figure>
-                <figure class="photo-card"><a class="photo-link" href="images/city-02.jpg" aria-label="Открыть фото: Петропавловская крепость"><img class="photo" src="images/city-02.jpg" alt="Стены Петропавловской крепости и река Нева" width="1200" height="800" loading="lazy" decoding="async"></a><figcaption>Петропавловская крепость</figcaption></figure>
-                <figure class="photo-card"><a class="photo-link" href="images/city-03.jpg" aria-label="Открыть фото: Медный всадник"><img class="photo" src="images/city-03.jpg" alt="Памятник Петру I «Медный всадник» в Санкт-Петербурге" width="1200" height="798" loading="lazy" decoding="async"></a><figcaption>Медный всадник</figcaption></figure>
+                <figure class="photo-card photo-first"><a class="photo-link" href="images/city-01.jpg" aria-label="Открыть фото: Дворцовая площадь"><img class="photo" src="images/city-01.jpg" alt="Дворцовая площадь, Александровская колонна и Зимний дворец" width="1200" height="576" loading="lazy" decoding="async"></a><figcaption>Дворцовая площадь</figcaption></figure>
+                <figure class="photo-card photo-middle"><a class="photo-link" href="images/city-02.jpg" aria-label="Открыть фото: Петропавловская крепость"><img class="photo" src="images/city-02.jpg" alt="Стены Петропавловской крепости и река Нева" width="1200" height="800" loading="lazy" decoding="async"></a><figcaption>Петропавловская крепость</figcaption></figure>
+                <figure class="photo-card photo-last"><a class="photo-link" href="images/city-03.jpg" aria-label="Открыть фото: Медный всадник"><img class="photo" src="images/city-03.jpg" alt="Памятник Петру I «Медный всадник» в Санкт-Петербурге" width="1200" height="798" loading="lazy" decoding="async"></a><figcaption>Медный всадник</figcaption></figure>
             </div>
         </section>
         

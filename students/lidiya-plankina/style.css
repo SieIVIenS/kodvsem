@@ -1,66 +1,628 @@
-/* Городской путеводитель: тема 05-city. */
-* { box-sizing: border-box; }
-body { margin: 0; background: #edf2f3; color: #233b42; font-family: Arial, sans-serif; font-size: 18px; line-height: 1.6; }
-.page { max-width: 1100px; margin: 30px auto; padding: 36px 40px; background: white; border-top: 10px solid #275e85; }
-a { color: #275e85; text-underline-offset: 4px; }
-a:focus-visible, summary:focus-visible { outline: 3px solid #b64725; outline-offset: 5px; }
-.back-link { display: inline-block; margin-bottom: 24px; font-size: 16px; }
-.header { display: flex; align-items: center; gap: 36px; padding: 10px 0 36px; }
-.header-text { flex: 1.2; min-width: 0; }
-.label, .section-label { color: #275e85; font-size: 15px; font-weight: bold; margin: 0 0 10px; }
-.main-title { font-size: 52px; line-height: 1.12; letter-spacing: -1.5px; margin: 18px 0; overflow-wrap: anywhere; }
-.subtitle { font-size: 21px; }
-.author-line, .city-line { font-size: 16px; margin: 8px 0; }
-.header-card { flex: 1; min-width: 0; margin: 0; background: #eaf3f8; border-bottom: 6px solid #275e85; }
-.header-photo { display: block; width: 100%; height: auto; max-height: 370px; object-fit: contain; }
-.header-card figcaption { padding: 12px 16px; font-size: 16px; }
-.menu { display: flex; flex-wrap: wrap; gap: 8px 26px; padding: 15px 0; border-top: 2px solid #233b42; border-bottom: 2px solid #233b42; }
-.menu a { padding: 6px 0; color: #233b42; text-decoration: none; font-weight: bold; }
-.menu a:hover { color: #275e85; text-decoration: underline; }
-.section { padding: 40px 0; border-bottom: 1px solid #ccd8db; scroll-margin-top: 20px; }
-.section-title { font-size: 34px; line-height: 1.2; margin: 0 0 22px; overflow-wrap: anywhere; }
-.text { font-size: 20px; max-width: 78ch; }
-.facts, .cards-row, .gallery-row { display: flex; gap: 22px; }
-.facts { margin-top: 28px; flex-wrap: wrap; }
-.fact-card { flex: 1 1 180px; padding: 16px 18px; background: #eaf3f8; border-left: 4px solid #275e85; }
-.fact-label { margin: 0 0 4px; font-size: 14px; color: #275e85; font-weight: bold; }
-.fact-text { margin: 0; font-size: 17px; }
-.place-card, .walk-card, .photo-card { flex: 1; min-width: 0; }
-.place-card { border-bottom: 3px solid #275e85; padding-bottom: 12px; }
-.place-image { display: block; width: 100%; height: 210px; object-fit: contain; background: #eaf3f8; }
-.card-title { font-size: 23px; line-height: 1.25; margin: 18px 0 12px; overflow-wrap: anywhere; }
-.card-text { font-size: 17px; }
-.walk-section { background: #eaf3f8; padding: 32px 26px; margin-top: 32px; }
-.step-number { margin: 0; font-size: 44px; font-weight: bold; color: #275e85; line-height: 1; }
-.walk-note { font-size: 16px; margin-bottom: 26px; }
-.photo-card { margin: 0; }
-.photo-link { display: block; }
-.photo { display: block; width: 100%; height: 245px; object-fit: contain; background: #eaf3f8; }
-.photo-card figcaption { margin-top: 10px; font-size: 16px; }
-.sources { margin-top: 32px; padding: 20px; background: #f5f7f7; font-size: 15px; }
-.sources summary { cursor: pointer; font-size: 17px; font-weight: bold; }
-.sources h3 { font-size: 18px; margin-bottom: 8px; }
-.sources ul { padding-left: 22px; }
-.sources li { margin-bottom: 8px; overflow-wrap: anywhere; }
-.footer { display: flex; flex-wrap: wrap; gap: 16px 30px; justify-content: space-between; align-items: center; padding-top: 28px; font-size: 16px; }
-.footer p { margin: 5px 0; }
-@media (max-width: 900px) {
- .page { padding: 30px; }
- .main-title { font-size: 42px; }
- .cards-row { flex-direction: column; }
- .place-image { height: auto; max-height: 340px; }
- .walk-card { padding: 10px 0; }
+/* Простая страница на HTML и CSS. Основные блоки располагаются с помощью Flexbox. */
+/* Петербург: газетная полоса с большой фотографией и колонками. */
+
+* {
+    box-sizing: border-box;
 }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    background: #dce5e8;
+    color: #233d4d;
+}
+
+a {
+    color: inherit;
+    text-underline-offset: 5px;
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+    outline: 3px solid #e08b20;
+    outline-offset: 5px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.page {
+    max-width: 1140px;
+    margin: 28px auto;
+    padding: 34px 40px;
+    background: #fffdf6;
+    border-top: 8px solid #233d4d;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 28px;
+    font-size: 15px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 26px;
+}
+
+.header-text {
+    flex: 1;
+    min-width: 0;
+    max-width: 850px;
+}
+
+.label {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.section-label {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #6a7377;
+}
+
+.main-title {
+    margin: 10px 0 22px;
+    line-height: 1.06;
+    overflow-wrap: anywhere;
+    font-family: Georgia, serif;
+    font-size: 68px;
+    font-weight: normal;
+}
+
+.subtitle {
+    font-size: 21px;
+    line-height: 1.5;
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.author-line {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.city-line {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.header-card {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    width: 100%;
+    border-top: 1px solid #233d4d;
+    padding-top: 12px;
+}
+
+.header-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 440px;
+    object-fit: cover;
+}
+
+.header-card figcaption {
+    margin: 0;
+    padding: 12px 16px;
+    font-size: 15px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    border-bottom: 1px solid #233d4d;
+}
+
+.header-card-text {
+    margin: 0;
+    padding: 12px 16px;
+    font-size: 15px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    margin: 30px 0 8px;
+    padding: 16px 0;
+    justify-content: center;
+    border-top: 4px double #233d4d;
+    border-bottom: 4px double #233d4d;
+}
+
+.menu a {
+    padding: 5px 0;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.section {
+    padding: 42px 0;
+    scroll-margin-top: 20px;
+    border-bottom: 1px solid #aeb9b8;
+}
+
+.section-title {
+    margin: 0 0 24px;
+    font-size: 36px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.text {
+    font-size: 19px;
+    max-width: 76ch;
+}
+
+.about-block {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-photo {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.small-text {
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.about-text {
+    flex: 1.5;
+    min-width: 0;
+}
+
+.facts {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 28px;
+    gap: 0;
+    border-top: 1px solid #b0babd;
+    border-bottom: 1px solid #b0babd;
+}
+
+.fact-card {
+    flex: 1 1 170px;
+    min-width: 0;
+    padding: 18px;
+    border-right: 1px solid #b0babd;
+}
+
+.fact-label {
+    margin: 0 0 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.fact-value {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.fact-text {
+    margin: 0;
+    font-size: 16px;
+}
+
+.fact-text strong {
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.cards-row {
+    display: flex;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.gallery-row {
+    display: flex;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.place-card {
+    min-width: 0;
+    margin: 0;
+    flex: 1 1 40%;
+}
+
+.walk-card {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    border-top: 4px double #233d4d;
+    padding-top: 20px;
+}
+
+.photo-card {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    border-bottom: 4px double #233d4d;
+    padding-bottom: 14px;
+}
+
+.place-image {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    height: 270px;
+}
+
+.place-description {
+    min-width: 0;
+}
+
+.card-title {
+    margin: 18px 0 12px;
+    font-size: 25px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.card-text {
+    margin: 0 0 18px;
+    font-size: 17px;
+}
+
+.walk-note {
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.step-number {
+    margin: 0 0 14px;
+    font-size: 52px;
+    line-height: 1;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    color: #456b80;
+}
+
+.photo-link {
+    display: block;
+}
+
+.photo {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    height: 210px;
+}
+
+.photo-card figcaption {
+    margin: 12px 0 0;
+    font-size: 16px;
+}
+
+.photo-text {
+    margin: 12px 0 0;
+    font-size: 16px;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px 28px;
+    margin-top: 26px;
+    padding: 28px 0 8px;
+    font-size: 15px;
+    border-top: 4px double #233d4d;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+#about {
+    max-width: 880px;
+    margin: auto;
+}
+
+.fact-last {
+    border-right: 0;
+}
+
+#places .cards-row {
+    flex-wrap: wrap;
+}
+
+.place-first {
+    flex-basis: 100%;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding-bottom: 26px;
+    border-bottom: 1px solid #b0babd;
+}
+
+.place-first .place-image {
+    width: 55%;
+    height: 280px;
+}
+
+.place-first .place-description {
+    flex: 1;
+}
+
+.place-first .card-title {
+    font-size: 32px;
+}
+
+.walk-section {
+    background: #edf2f2;
+    padding: 34px 28px;
+    margin-top: 34px;
+}
+
+/* На узком экране колонки располагаются друг под другом. */
+@media (max-width: 900px) {
+    .page {
+        padding: 28px;
+    }
+
+    .main-title {
+        font-size: 46px;
+        letter-spacing: -1px;
+    }
+
+    .header {
+        gap: 26px;
+    }
+
+    .cards-row {
+        flex-wrap: wrap;
+    }
+
+    .walk-card {
+        flex: 1 1 230px;
+    }
+
+    .place-card {
+        min-width: 0;
+    }
+
+    .place-image {
+        height: 220px;
+    }
+
+    .section-title {
+        font-size: 33px;
+    }
+
+}
+
 @media (max-width: 700px) {
- .page { margin: 0; padding: 24px 18px; }
- .header, .gallery-row { flex-direction: column; align-items: stretch; }
- .header { gap: 24px; }
- .main-title { font-size: 39px; }
- .section-title { font-size: 28px; }
- .section { padding: 30px 0; }
- .walk-section { padding: 26px 18px; }
- .photo { height: auto; max-height: 420px; }
- .menu { gap: 8px 18px; font-size: 16px; }
- .text { font-size: 18px; }
- .sources { padding: 16px; }
+    .page {
+        margin: 0;
+        padding: 24px 18px;
+        border-left: 0;
+        border-right: 0;
+        border-radius: 0;
+    }
+
+    .back-link {
+        margin-bottom: 22px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 0;
+        gap: 24px;
+    }
+
+    .header-text {
+        padding: 0;
+        display: block;
+    }
+
+    .header-card {
+        flex: auto;
+        width: 100%;
+        padding: 10px;
+        margin: 0;
+    }
+
+    .main-title {
+        font-size: 42px;
+        letter-spacing: -1px;
+        line-height: 1.08;
+    }
+
+    .subtitle {
+        font-size: 20px;
+        padding: 0;
+        border: 0;
+    }
+
+    .header-photo {
+        height: auto;
+        max-height: 380px;
+        object-fit: contain;
+    }
+
+    .menu {
+        gap: 8px 14px;
+        justify-content: flex-start;
+        padding: 14px 12px;
+    }
+
+    .menu a {
+        flex: 1 1 40%;
+        font-size: 16px;
+        text-align: left;
+        padding: 8px 0;
+        border: 0;
+    }
+
+    .menu .menu-first {
+        border-left: 0;
+    }
+
+    .section {
+        padding: 32px 0;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .text {
+        font-size: 18px;
+    }
+
+    .about-block {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-photo {
+        flex: auto;
+    }
+
+    .about-text {
+        flex: auto;
+    }
+
+    .facts {
+        gap: 12px;
+        border: 0;
+    }
+
+    .fact-card {
+        flex: 1 1 100%;
+        border-right: 0;
+    }
+
+    .cards-row, #places .cards-row, .gallery-row {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .place-card, .place-first, .place-last, .place-middle {
+        flex: auto;
+        display: block;
+        width: 100%;
+        margin-top: 0;
+        padding: 16px;
+        border-right: 0;
+    }
+
+    .place-image, .place-first .place-image, .place-last .place-image {
+        width: 100%;
+        height: auto;
+        max-height: 380px;
+        object-fit: contain;
+    }
+
+    .place-description {
+        display: block;
+        margin-top: 18px;
+        padding: 0;
+    }
+
+    .place-description .card-title {
+        font-size: 26px;
+        margin: 18px 0 12px;
+    }
+
+    .card-title {
+        font-size: 25px;
+    }
+
+    .card-text {
+        font-size: 17px;
+    }
+
+    .walk-section, #places {
+        padding: 26px 18px;
+    }
+
+    .walk-card {
+        flex: auto;
+    }
+
+    .walk-card .card-title {
+        margin-top: 0;
+    }
+
+    .step-number {
+        font-size: 40px;
+    }
+
+    #gallery {
+        padding: 28px 16px;
+    }
+
+    .gallery-row {
+        padding: 0;
+    }
+
+    .photo-card, .photo-first {
+        flex: auto;
+        display: block;
+        width: 100%;
+    }
+
+    .photo-middle {
+        margin-top: 0;
+    }
+
+    .photo, .photo-first .photo {
+        width: 100%;
+        height: auto;
+        max-height: 420px;
+        object-fit: contain;
+    }
+
+    .photo-text {
+        margin-top: 14px;
+        font-size: 18px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 24px 0 8px;
+    }
+
 }

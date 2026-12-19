@@ -1,344 +1,370 @@
-/* Общий вид. Здесь можно поменять фон и цвет текста. */
+/* Простые HTML и CSS: оформление без библиотек. */
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    padding: 24px;
-    background: #121b17;
-    color: #f1f7f3;
-    font-family: "Courier New", monospace;
+    font-family: Arial, sans-serif;
     font-size: 18px;
-    line-height: 1.6;
+    line-height: 1.65;
 }
 
-.page {
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
-h1, h2, h3, p {
-    margin: 0;
+h1, h2, h3, p, figure {
+    margin-top: 0;
 }
 
 h1, h2, h3 {
-    line-height: 1.2;
+    line-height: 1.15;
+}
+
+h1, h2, h3, p, a, figcaption, li {
+    overflow-wrap: break-word;
+}
+
+h1 {
+    font-size: 58px;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+h3 {
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
 a {
     color: inherit;
+    text-underline-offset: 5px;
 }
 
 a:focus-visible {
-    outline: 3px solid #b5ef94;
+    outline: 3px solid #e87524;
     outline-offset: 5px;
 }
 
-/* Шапка: текст слева и игровой кадр справа. */
-.header {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-    padding: 44px;
-    background: #22382b;
-    border: 3px solid #b5ef94;
-    box-shadow: 6px 6px 0 #49653d;
+figure {
+    margin: 0;
 }
 
-.header-text {
-    flex: 2;
+.section {
+    scroll-margin-top: 24px;
 }
 
-.label {
-    margin-bottom: 18px;
-    color: #b5ef94;
-    font-size: 16px;
-}
-
-h1 {
-    font-size: 46px;
-    margin-bottom: 24px;
+.label, .eyebrow {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
 }
 
-.header-text > p:last-child {
-    color: #d0dfd5;
+.back-link, .project-nav, .project-bar {
+    font-size: 15px;
+}
+
+.back-link {
+    display: inline-block;
+    margin: 18px 0;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 26px;
+    padding: 28px 0;
+    font-size: 15px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+figcaption {
+    font-size: 16px;
+    padding-top: 12px;
+}
+
+/* Игровая витрина: крупная заставка, блочные кнопки и карточки уровней. */
+body {
+    background: #101b14;
+    color: #edf7e2;
+    font-family: 'Courier New', monospace;
+}
+
+.page {
+    max-width: 1160px;
+    width: 92%;
+    margin: 22px auto;
+}
+
+.back-link {
+    color: #d0e7b6;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    background: #263d24;
+    border: 3px solid #a7cf69;
+    box-shadow: 8px 8px 0 #41562f;
+}
+
+.header-text {
+    padding: 34px 40px 18px;
+}
+
+h1 {
+    font-size: 66px;
+    text-transform: uppercase;
+    color: #d5ef88;
+    letter-spacing: -2px;
+}
+
+.header-text p {
+    max-width: 760px;
 }
 
 .header-card {
-    flex: 1;
-    padding: 24px;
-    background: #b5ef94;
-    color: #17291d;
-    text-align: center;
-    border: 3px solid #101a14;
-    box-shadow: 5px 5px 0 #101a14;
+    padding: 0 22px 22px;
+}
+
+.header-photo {
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+    background: #0c150f;
+    border: 3px solid #67854b;
 }
 
 .header-card p {
-    font-weight: bold;
+    margin: 16px 0 0;
+    text-align: right;
 }
 
-/* Меню: ссылки ведут к разделам этой страницы. */
+.label {
+    color: #f3cb76;
+}
+
 .menu {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    padding: 24px 0;
+    gap: 14px;
+    margin: 32px 0;
 }
 
 .menu a {
-    padding: 10px 18px;
-    border: 2px solid #b5ef94;
-    box-shadow: 3px 3px 0 #49653d;
-    color: #f1f7f3;
+    flex: 1;
+    min-width: 150px;
+    padding: 14px;
+    background: #d5ef88;
+    color: #172514;
+    border: 3px solid #67854b;
     text-decoration: none;
+    text-align: center;
+    font-weight: bold;
 }
 
 .menu a:hover {
-    background: #b5ef94;
-    color: #17291d;
+    background: #f3cb76;
+    border-color: #f3cb76;
 }
 
-/* Разделы и карточки. */
 .section {
-    margin-bottom: 24px;
-    padding: 36px;
-    background: #1c2a22;
-    border: 2px solid #4c6957;
-    scroll-margin-top: 20px;
+    padding: 30px 0;
 }
 
 h2 {
-    margin-bottom: 18px;
-    font-size: 30px;
-}
-
-.section > p {
-    margin-bottom: 26px;
-    color: #d0dfd5;
+    border-left: 10px solid #f3cb76;
+    padding-left: 18px;
+    text-transform: uppercase;
 }
 
 .row {
     display: flex;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 24px;
 }
 
 .card {
+    flex: 1 1 28%;
+    min-width: 0;
+    background: #233527;
+    border: 2px solid #668751;
+    padding: 20px;
+}
+
+.card-photo {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    background: #101b14;
+    margin-bottom: 22px;
+}
+
+.card h3 {
+    color: #d5ef88;
+}
+
+.featured-card {
+    flex-basis: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 28px;
+}
+
+.featured-card .card-photo {
+    width: 48%;
+    height: 260px;
+    margin-bottom: 0;
+}
+
+.card-copy {
     flex: 1;
-    min-width: 220px;
-    padding: 24px;
-    background: #2b3d30;
-    border: 2px solid #8cb178;
-    box-shadow: 4px 4px 0 #101a14;
+    min-width: 0;
 }
 
-h3 {
-    margin-bottom: 14px;
-    font-size: 22px;
+#heroes {
+    border-top: 3px dashed #668751;
+    border-bottom: 3px dashed #668751;
 }
 
-.card p {
-    color: #d0dfd5;
+#heroes .card {
+    background: #d5e5bb;
+    color: #20321e;
+    border-color: #a7cf69;
 }
 
-/* Галерея: шесть картинок и подписи. */
+#heroes .card h3 {
+    color: #20321e;
+}
+
+.controls-card {
+    border-color: #f3cb76;
+    background: #3e3723;
+}
+
+.keyboard-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-height: 210px;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.keyboard-controls div {
+    display: flex;
+    gap: 8px;
+}
+
+kbd {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 2px solid #f3cb76;
+    box-shadow: 3px 3px 0 #8e773d;
+    color: #f3cb76;
+    font-size: 24px;
+}
+
 .gallery {
     display: flex;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 24px;
 }
 
 .photo {
-    flex: 1 1 28%;
-    min-width: 220px;
-    padding: 12px;
-    background: #2b3d30;
-    border: 2px solid #8cb178;
-    box-shadow: 4px 4px 0 #101a14;
+    flex: 1 1 42%;
+    min-width: 0;
+    background: #233527;
+    border: 2px solid #668751;
+    padding: 14px;
 }
 
 .photo img {
-    display: block;
     width: 100%;
-    height: auto;
-    border: 2px solid #17291d;
+    height: 300px;
+    object-fit: contain;
+    background: #101b14;
 }
 
-.photo p {
-    padding: 14px 4px 4px;
-    font-size: 16px;
+.panorama {
+    flex-basis: 60%;
 }
 
-/* Подвал. */
 .footer {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 16px;
-    padding: 18px 6px;
-    color: #d0dfd5;
-    font-size: 16px;
+    border-top: 3px solid #a7cf69;
+    color: #d0e7b6;
 }
 
-.footer a:hover {
-    color: #b5ef94;
-}
-
-/* На телефоне блоки располагаются друг под другом. */
-@media (max-width: 700px) {
-    body {
-        padding: 14px;
-    }
-
-    .header {
-        flex-direction: column;
-        align-items: stretch;
-        padding: 26px;
-        gap: 24px;
-    }
-
+@media (max-width: 800px) {
     h1 {
-        font-size: 36px;
+        font-size: 50px;
     }
-
-    .menu {
-        justify-content: flex-start;
-        gap: 10px;
+    .card {
+        flex-basis: 44%;
     }
-
-    .menu a {
-        padding: 9px 13px;
-        font-size: 16px;
+    #rules .advice-card {
+        flex-basis: 100%;
     }
-
-    .section {
-        padding: 24px;
+    .featured-card {
+        display: block;
     }
+    .featured-card .card-photo {
+        width: 100%;
+        margin-bottom: 22px;
+    }
+}
 
+@media (max-width: 600px) {
+    .page {
+        width: 90%;
+    }
+    h1 {
+        font-size: 39px;
+        letter-spacing: -1px;
+    }
     h2 {
         font-size: 27px;
     }
-
-    .row, .gallery {
-        flex-direction: column;
+    .header-text {
+        padding: 24px 20px 8px;
     }
-
-    .card, .photo {
-        min-width: 0;
-    }
-
-}
-
-/* Карточки реагируют на наведение. */
-.card:hover, .photo:hover {
-    border-color: #b5ef94;
-    background: #334936;
-}
-
-/* Готовая страница ученика. */
-body {
-    overflow-wrap: anywhere;
-}
-.back-link {
-    display: inline-block;
-    margin-bottom: 24px;
-    font-size: 16px;
-    text-underline-offset: 5px;
-}
-.back-link:hover {
-    color: #b5ef94;
-}
-.header-text, .header-card {
-    min-width: 0;
-}
-.card, .photo {
-    min-width: 0;
-}
-.row {
-    align-items: flex-start;
-}
-.card {
-    flex: 1 1 240px;
-}
-.gallery {
-    align-items: flex-start;
-}
-.photo {
-    margin: 0;
-}
-.photo figcaption {
-    padding: 14px 4px 4px;
-    font-size: 16px;
-}
-.gallery-group {
-    margin-top: 24px;
-}
-@media (max-width: 700px) {
-    h1 {
-        font-size: 33px;
+    .header-card {
+        padding: 0 14px 14px;
     }
     .header {
-        padding: 22px;
+        box-shadow: 5px 5px 0 #41562f;
     }
-    .section {
-        padding: 20px;
+    .menu a {
+        min-width: 120px;
+        font-size: 16px;
     }
-    .row, .gallery {
-        align-items: stretch;
+    .card, .photo, .panorama {
+        flex-basis: 100%;
     }
-    .card, .photo {
-        flex: auto;
-        width: 100%;
+    .card-photo, .photo img {
+        height: auto;
+        max-height: 330px;
+    }
+    .keyboard-controls {
+        min-height: 170px;
+    }
+    .card {
+        padding: 18px;
     }
 }
 
-/* Кадры из материалов проекта вместо крупных эмодзи. */
-.header-photo, .card-photo {
-    display: block;
-    width: 100%;
-    height: auto;
-    margin-bottom: 18px;
-    border: 2px solid #8cb178;
-    background: #17291d;
-    object-fit: contain;
-}
-.header-photo {
-    border-color: #17291d;
-}
-.card-photo {
-    height: 170px;
-}
-.card-photo-portrait {
-    height: 220px;
-}
-.keyboard-controls {
-    margin-bottom: 18px;
-    padding: 21px 8px;
-    text-align: center;
-    background: #17291d;
-    border: 2px solid #8cb178;
-}
-.keyboard-controls kbd {
-    display: inline-block;
-    min-width: 40px;
-    margin: 3px;
-    padding: 5px;
-    border: 2px solid #8cb178;
-    box-shadow: 2px 2px 0 #111b15;
-    background: #b5ef94;
-    color: #17291d;
-    font: bold 24px/1.2 Arial, sans-serif;
-}
-@media (max-width: 700px) {
-    .card-photo {
-        height: auto;
-        max-height: 340px;
-    }
-    .card-photo-portrait {
-        height: 300px;
-    }
-}
