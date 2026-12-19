@@ -153,6 +153,25 @@ a:focus-visible {
     margin-bottom: 0;
 }
 
+.family-kitchen {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    gap: 28px;
+}
+
+.family-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 3px double #a3635c;
+    border-radius: 3px;
+}
+
+.family-kitchen-text {
+    min-width: 0;
+}
+
 /* Три карточки с любимыми блюдами */
 .row {
     display: flex;
@@ -312,6 +331,11 @@ a:focus-visible {
 
     .family-note {
         padding: 20px;
+    }
+
+    .family-kitchen {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
     }
 
     .footer {
