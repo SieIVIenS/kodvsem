@@ -23,6 +23,7 @@ h1, h2, h3, p, a, figcaption, li {
 }
 
 h1 {
+    overflow-wrap: normal;
     font-size: 58px;
     margin-bottom: 24px;
 }
@@ -346,7 +347,7 @@ h1 {
     color: #c9badf;
 }
 
-@media (max-width: 850px) {
+@media (max-width: 900px) {
     h1 {
         font-size: 54px;
     }
@@ -366,7 +367,7 @@ h1 {
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
     h1 {
         font-size: 45px;
         letter-spacing: -1px;
