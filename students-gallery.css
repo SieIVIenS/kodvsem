@@ -10,11 +10,33 @@
 .student-card-link:hover { text-decoration: none; background: #fafcfe; }
 .student-card:focus-within { outline: 3px solid #934600; outline-offset: 4px; }
 .student-card-link:focus-visible { outline: none; box-shadow: none; }
-.student-preview { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 3/2; background: var(--project-tint); border-bottom: 5px solid var(--project-accent); overflow: hidden; }
-.student-preview img { width: 100%; height: 100%; object-fit: contain; }
-.student-preview-text { flex-direction: column; gap: 12px; padding: 24px; text-align: center; }
-.student-symbol { font-size: 4.1rem; line-height: 1.1; }
-.student-preview-title { max-width: 19ch; font-size: 1.2rem; font-weight: 700; line-height: 1.2; }
+/* Настоящий первый экран сайта в простой рамке окна. */
+.student-preview {
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #d5e0e8;
+    overflow: hidden;
+}
+.student-preview-bar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    height: 24px;
+    padding: 0 11px;
+    background: #edf2f6;
+    border-bottom: 1px solid #d5e0e8;
+}
+.student-preview-bar span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #a4b5c2;
+}
+.student-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 .student-card-body { display: flex; flex-direction: column; flex: 1; padding: 21px; }
 .student-theme { color: #476074; font-size: .76rem; line-height: 1.35; margin-bottom: 10px; }
 .student-card .student-card-body h2 { font-size: 1.35rem; letter-spacing: -.025em; line-height: 1.2; overflow-wrap: anywhere; margin: 0 0 12px; }
