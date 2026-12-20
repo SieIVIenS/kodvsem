@@ -1,0 +1,410 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #e8dfd3;
+    color: #413127;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+.page {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 28px;
+    background: #fffcf5;
+}
+
+a {
+    color: #784025;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: #ad4b21;
+}
+
+a:focus-visible {
+    outline: 3px solid #b94d20;
+    outline-offset: 5px;
+}
+
+.topline, .header, .menu, .section-heading, .story-row, .school-row, .tags, .gallery, .footer {
+    display: flex;
+    gap: 28px;
+}
+
+.topline {
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+.topline p {
+    margin: 0;
+}
+
+.header {
+    align-items: center;
+    padding: 40px;
+    background: #f3d9ac;
+    border-bottom: 8px solid #b56538;
+    border-radius: 22px 22px 0 0;
+}
+
+.header-text {
+    flex: 1 1 54%;
+    min-width: 0;
+}
+
+.label {
+    margin: 0 0 18px;
+    color: #794a2e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+h1, h2, h3 {
+    line-height: 1.12;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: 67px;
+    letter-spacing: -2px;
+}
+
+p {
+    margin: 0 0 18px;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+.intro {
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+.album-link {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 10px 18px;
+    border: 2px solid #784025;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.header-photo {
+    flex: 1 1 46%;
+    min-width: 0;
+    margin: 0;
+    padding: 10px;
+    background: #fffaf0;
+    border-radius: 4px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.header-photo figcaption {
+    padding: 15px 6px 6px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.menu {
+    flex-wrap: wrap;
+    gap: 10px 32px;
+    justify-content: center;
+    padding: 22px 14px;
+    border-bottom: 1px solid #dcc9b5;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 42px 10px;
+    scroll-margin-top: 16px;
+}
+
+.section-heading {
+    gap: 16px;
+    align-items: baseline;
+    margin-bottom: 28px;
+}
+
+.section-number {
+    margin: 0;
+    padding: 4px 11px;
+    border: 1px solid #caa27b;
+    border-radius: 8px;
+    color: #9c542f;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+h2 {
+    min-width: 0;
+    margin: 0;
+    font-size: 38px;
+    letter-spacing: -1px;
+}
+
+h3 {
+    margin: 0 0 18px;
+    font-size: 26px;
+}
+
+.story-row {
+    align-items: center;
+    gap: 36px;
+}
+
+.story-text {
+    flex: 1 1 56%;
+    min-width: 0;
+}
+
+.story-photo {
+    flex: 1 1 44%;
+    min-width: 0;
+    margin: 0;
+    padding: 8px;
+    background: #fff;
+    border: 1px solid #ddc9b5;
+}
+
+.story-photo figcaption {
+    padding: 12px 8px 6px;
+    color: #77543d;
+    font-size: 14px;
+}
+
+.together-section {
+    padding: 32px;
+    background: #f0e9da;
+    border-radius: 14px;
+}
+
+.note {
+    margin-top: 25px;
+    padding: 22px;
+    border-left: 5px solid #b56538;
+    background: #fff9ee;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.school-row {
+    align-items: flex-start;
+    gap: 36px;
+}
+
+.school-text {
+    flex: 1 1 60%;
+    min-width: 0;
+}
+
+.tags {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.tags span {
+    padding: 5px 13px;
+    background: #f4e3c9;
+    border-radius: 18px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hobby-card {
+    flex: 1 1 40%;
+    min-width: 0;
+    padding: 27px;
+    background: #dde8e3;
+    border-top: 5px solid #527568;
+    border-radius: 0 0 12px 12px;
+    color: #284b3f;
+    font-size: 17px;
+}
+
+.hobby-emoji {
+    font-size: 40px;
+    margin-bottom: 14px;
+}
+
+.gallery-section {
+    border-top: 1px solid #dcc9b5;
+}
+
+.gallery-intro {
+    max-width: 720px;
+    margin-bottom: 28px;
+}
+
+.gallery {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.photo-card {
+    width: calc(33.333% - 16px);
+    margin: 0;
+    padding: 9px;
+    background: #fff;
+    border: 1px solid #ddc9b5;
+    border-bottom: 5px solid #d5ab7d;
+}
+
+.photo-card figcaption {
+    padding: 15px 8px 9px;
+    color: #634632;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.footer {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 26px;
+    border-radius: 12px;
+    background: #574031;
+    color: #fff9eb;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #fff0cf;
+}
+
+.footer-title {
+    margin-bottom: 5px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .header {
+        padding: 28px;
+        gap: 22px;
+    }
+
+    h1 {
+        font-size: 51px;
+    }
+
+    .intro {
+        font-size: 19px;
+    }
+
+    .photo-card {
+        width: calc(50% - 12px);
+    }
+
+    .story-row, .school-row {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 650px) {
+    body {
+        font-size: 17px;
+    }
+
+    .page {
+        padding: 16px;
+    }
+
+    .topline {
+        gap: 8px;
+        margin-bottom: 18px;
+    }
+
+    .header, .story-row, .school-row {
+        flex-direction: column;
+    }
+
+    .header {
+        padding: 24px;
+        align-items: stretch;
+    }
+
+    h1 {
+        font-size: 44px;
+        letter-spacing: -1px;
+    }
+
+    .header-photo, .story-photo {
+        width: 100%;
+    }
+
+    .menu {
+        justify-content: flex-start;
+        gap: 12px 22px;
+        padding: 20px 0;
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 30px 0;
+    }
+
+    .section-heading {
+        gap: 12px;
+        margin-bottom: 22px;
+    }
+
+    h2 {
+        font-size: 29px;
+        letter-spacing: 0;
+    }
+
+    .together-section {
+        padding: 23px 18px;
+    }
+
+    .note {
+        padding: 18px;
+        font-size: 19px;
+    }
+
+    .hobby-card {
+        padding: 23px;
+    }
+
+    .gallery {
+        gap: 20px;
+    }
+
+    .photo-card {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 22px;
+        gap: 18px;
+    }
+}

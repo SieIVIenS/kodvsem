@@ -1,0 +1,89 @@
+/* Небесные цвета и простые карточки для моей игры. */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #e8f5fb;
+    color: #233f58;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+}
+.page { max-width: 1160px; margin: 0 auto; padding: 26px; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.15; word-break: normal; overflow-wrap: normal; hyphens: none; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #ac6411; outline-offset: 5px; }
+img { display: block; max-width: 100%; }
+.top-line { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-bottom: 24px; font-size: 15px; }
+.top-line a { font-weight: bold; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.header { display: flex; align-items: center; gap: 38px; padding: 38px; background: #fffdf6; border: 2px solid #bfdde8; border-radius: 32px; }
+.header-text { flex: 1.4; min-width: 0; }
+.label { margin-bottom: 20px; font-size: 15px; font-weight: bold; color: #3d657c; letter-spacing: 1px; text-transform: uppercase; }
+h1 { margin-bottom: 24px; color: #1d5f86; font-size: 66px; letter-spacing: -2px; }
+.subtitle { font-size: 20px; }
+.badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.badges p { padding: 7px 12px; border-radius: 12px; background: #e4f2f6; font-size: 15px; font-weight: bold; }
+.hero-picture { flex: 1; min-width: 0; padding: 10px; border-radius: 26px; background: #f9dc89; }
+.hero-picture img { width: 100%; height: auto; border-radius: 18px; }
+.hero-picture figcaption { padding: 12px 4px 4px; font-size: 16px; text-align: center; font-weight: bold; }
+.menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 22px 0 6px; }
+.menu a { padding: 10px 24px; border: 2px solid #386a86; border-radius: 30px; background: #fff; font-weight: bold; text-decoration: none; }
+.menu a:hover { background: #f9dc89; }
+.section { margin-top: 28px; padding: 32px; background: #fff; border-radius: 26px; scroll-margin-top: 20px; }
+.section-label { margin-bottom: 10px; color: #527185; font-size: 14px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
+h2 { margin-bottom: 22px; color: #1d5f86; font-size: 38px; }
+h3 { margin-bottom: 12px; font-size: 23px; }
+.intro { max-width: 880px; font-size: 20px; }
+.cards-row { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 28px; }
+.card { flex: 1 1 240px; min-width: 0; padding: 24px; border-radius: 20px; }
+.blue-card { background: #e7f3fa; }
+.yellow-card { background: #fff1c6; }
+.pink-card { background: #fbe8e0; }
+.emoji { margin-bottom: 16px; font-size: 40px; line-height: 1; }
+.characters { display: flex; flex-wrap: wrap; gap: 18px; }
+.character { display: flex; align-items: flex-start; gap: 18px; flex: 1 1 390px; padding: 24px; border: 2px solid #cce3ed; border-radius: 20px; }
+.character > div { min-width: 0; }
+.character-icon { flex-shrink: 0; font-size: 40px; }
+.balloon-card { background: #f1f8fb; }
+.rules-section { background: #244e68; color: #fff; }
+.rules-section h2, .rules-section .section-label { color: #fff1c6; }
+.rule { flex: 1 1 240px; min-width: 0; padding: 6px 12px 12px 0; }
+.number { display: inline-block; margin-bottom: 20px; padding: 4px 18px; border-radius: 16px; background: #f9dc89; color: #244e68; font-size: 28px; font-weight: bold; }
+.gallery { display: flex; flex-wrap: wrap; gap: 20px; }
+.photo-card { flex: 1 1 28%; min-width: 230px; padding: 10px; background: #f0f7fa; border: 1px solid #cce0e8; border-radius: 20px; }
+.photo-card img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 12px; background: #e3eef1; }
+.photo-card figcaption { padding: 14px 5px 5px; font-size: 16px; }
+.photo-card span { color: #35708e; font-weight: bold; }
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; padding: 30px 8px 10px; font-size: 16px; }
+.footer a { font-weight: bold; text-underline-offset: 4px; }
+/* На небольшом экране блоки становятся друг под другом. */
+@media (max-width: 850px) {
+    .header { gap: 24px; padding: 28px; }
+    h1 { font-size: 48px; }
+    .section { padding: 26px; }
+    .photo-card { flex-basis: 42%; min-width: 0; }
+}
+@media (max-width: 620px) {
+    .page { padding: 14px; }
+    .top-line { font-size: 14px; margin-bottom: 18px; }
+    .header { flex-direction: column; padding: 22px; gap: 26px; border-radius: 24px; }
+    .header-text, .hero-picture { width: 100%; }
+    h1 { font-size: 42px; letter-spacing: -1px; }
+    .subtitle { font-size: 18px; }
+    .hero-picture { max-width: 380px; }
+    .menu { gap: 8px; }
+    .menu a { padding: 8px 15px; font-size: 16px; }
+    .section { padding: 22px; margin-top: 20px; }
+    h2 { font-size: 30px; }
+    h3 { font-size: 22px; }
+    .intro { font-size: 18px; }
+    .card, .character { padding: 20px; }
+    .character { flex-direction: column; gap: 12px; }
+    .photo-card { flex-basis: 100%; }
+}
+@media (max-width: 360px) {
+    .header, .section { padding: 18px; }
+    h1 { font-size: 36px; }
+    h2 { font-size: 27px; }
+    h3 { font-size: 20px; }
+}

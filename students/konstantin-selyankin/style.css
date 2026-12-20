@@ -1,0 +1,109 @@
+/* Синяя личная газета. Все блоки собраны с помощью Flexbox. */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #e9eff3;
+    color: #233948;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+}
+.container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 42px;
+    background: #fffef9;
+}
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.2; }
+h1, h2, h3 { word-break: normal; overflow-wrap: normal; hyphens: none; }
+h2 { font-size: 37px; margin-bottom: 20px; }
+h3 { font-size: 27px; margin-bottom: 18px; }
+p { margin-bottom: 18px; }
+a { color: #245c80; text-underline-offset: 4px; }
+a:hover { color: #123952; }
+a:focus-visible { outline: 3px solid #477b9a; outline-offset: 4px; }
+img { display: block; width: 100%; max-width: 100%; height: auto; }
+figure { margin: 0; }
+figcaption { padding-top: 10px; font-size: 15px; color: #516778; }
+.topline {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 20px;
+    padding: 22px 0 16px;
+    border-bottom: 1px solid #91a7b3;
+    font-size: 14px;
+}
+.topline p { margin: 0; }
+.masthead { padding: 32px 0 28px; text-align: center; }
+.masthead h1 { margin-bottom: 15px; font-size: 64px; font-weight: normal; color: #174e71; }
+.masthead p:last-child { margin: 0; font-size: 17px; }
+.rubric { margin-bottom: 12px; color: #456b82; font-size: 13px; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase; }
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    padding: 15px 0;
+    border-top: 5px solid #245c80;
+    border-bottom: 1px solid #91a7b3;
+}
+.navigation a { font-size: 16px; font-weight: bold; text-decoration: none; }
+.navigation a:hover { text-decoration: underline; }
+.hero { display: flex; align-items: center; gap: 36px; padding: 42px 0; }
+.hero-story { flex: 1; min-width: 0; }
+.hero-story h2 { font-size: 41px; font-weight: normal; }
+.lead { font-size: 20px; }
+.hero-photo { flex: 1; min-width: 0; padding: 12px; background: #e5eef4; }
+.section { padding: 32px 0 42px; border-top: 2px solid #245c80; scroll-margin-top: 20px; }
+.section-heading { margin-bottom: 26px; }
+.columns { display: flex; gap: 36px; }
+.story { flex: 1; min-width: 0; }
+.story + .story { padding-left: 32px; border-left: 1px solid #bacbd5; }
+.story-number { font-size: 12px; font-weight: bold; letter-spacing: 1px; color: #527185; }
+.note { margin-top: 20px; padding: 26px 30px; border-left: 5px solid #507a94; background: #eaf1f5; }
+.note p:last-child { margin-bottom: 0; }
+.feature-row { display: flex; align-items: center; gap: 38px; margin-top: 28px; }
+.feature-text { flex: 1; min-width: 0; }
+.feature-photo { flex: 1; min-width: 0; }
+.portrait { flex: 0 1 36%; }
+.music-row { padding-top: 30px; border-top: 1px solid #bacbd5; }
+.gallery { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 28px; }
+.photo-card { flex: 1 1 28%; min-width: 0; padding-bottom: 14px; border-bottom: 1px solid #bacbd5; }
+.photo-card img { aspect-ratio: 3 / 4; object-fit: contain; background: #eaf1f5; }
+.wide-photo { flex-basis: 43%; }
+.wide-photo img { aspect-ratio: 4 / 3; }
+.footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; padding: 24px 0 30px; border-top: 5px solid #245c80; font-size: 15px; }
+.footer p { margin-bottom: 0; }
+
+@media (max-width: 800px) {
+    .container { padding: 0 26px; }
+    .masthead h1 { font-size: 50px; }
+    .hero { gap: 24px; }
+    .hero-story h2 { font-size: 33px; }
+    .lead { font-size: 18px; }
+    .columns { gap: 24px; }
+    .story + .story { padding-left: 24px; }
+    .feature-row { gap: 24px; }
+    .gallery { gap: 20px; }
+}
+@media (max-width: 600px) {
+    body { font-size: 16px; }
+    .container { padding: 0 18px; }
+    .masthead { padding: 26px 0; }
+    .masthead h1 { font-size: 37px; }
+    .masthead p:last-child { font-size: 15px; }
+    .navigation { justify-content: flex-start; gap: 10px 22px; }
+    .navigation a { font-size: 15px; }
+    .hero, .columns, .feature-row { flex-direction: column; align-items: stretch; }
+    .hero { padding: 28px 0; }
+    .hero-story h2 { font-size: 34px; }
+    .story + .story { padding: 24px 0 0; border-left: 0; border-top: 1px solid #bacbd5; }
+    .section { padding: 27px 0; }
+    h2 { font-size: 31px; }
+    h3 { font-size: 25px; }
+    .note { padding: 22px; }
+    .photo-card, .wide-photo { flex-basis: 100%; }
+    .photo-card img, .wide-photo img { aspect-ratio: auto; }
+}
